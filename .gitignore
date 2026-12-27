@@ -1,0 +1,23 @@
+/UnityProje/Library/
+/UnityProje/Temp/
+/UnityProje/Logs/
+/UnityProje/UserSettings/
+/UnityProje/obj/
+/UnityProje/*.csproj
+/UnityProje/*.sln
+/UnityProje/*.slnx
+# ilk kurulumun urettigi dosyalar
+/UnityProje/Assets/Uretilen/**/*.asset*
+/UnityProje/Assets/Uretilen/**/*.mat*
+/UnityProje/Assets/Uretilen/**/*.prefab*
+/UnityProje/Assets/Uretilen/**/*.controller*
+/UnityProje/Assets/Uretilen/**/*.mask*
+/UnityProje/Assets/Uretilen/**/*.terrainlayer*
+/UnityProje/Assets/Sahneler/
+/UnityProje/Assets/Dokular/Karakter_A.png*
+/UnityProje/Assets/Dokular/Karakter_N.png*
+/Build/
+/Loglar/
+/.kilit/
+*.blend1
+__pycache__/
